@@ -1,9 +1,9 @@
 # GanttCreator
 
 ## Aclaraciones
-1- Una vez que sos expulsado en RR,  te resetas (no es que conservas el tiempo de lo que te falta en RR)
-2- Los cores tienen prioridad. Dicha prioridad se da por el nombre. Ej: C1 y C2 se bloquean en el mismo tiempo. El proceso corriendo en C1 usara primero el IO y luego se lo dará al C2.
-3- La expulsion tiene prioridad en la cola de readys sobre los procesos nuevos de bloqueado o de los nuevos que estan entrando
+1. Una vez que sos expulsado en RR,  te resetas (no es que conservas el tiempo de lo que te falta en RR)
+2. Los cores tienen prioridad. Dicha prioridad se da por el nombre. Ej: C1 y C2 se bloquean en el mismo tiempo. El proceso corriendo en C1 usara primero el IO y luego se lo dará al C2.
+3. La expulsion tiene prioridad en la cola de readys sobre los procesos nuevos de bloqueado o de los nuevos que estan entrando
 
 ## Archivos
 Para correr el TP, en la clase Main, modificar el path del archivo donde se quiere leer.
