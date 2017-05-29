@@ -1,4 +1,4 @@
-# ## GanttCreator
+# GanttCreator
 
 ## Aclaraciones
 1- Una vez que sos expulsado en RR,  te resetas (no es que conservas el tiempo de lo que te falta en RR)
