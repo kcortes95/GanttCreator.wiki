@@ -13,12 +13,12 @@ Si llega a tener conflictos con respecto al HTML (de la UI), tambien debe modifi
 ## Ejemplos
 Se suben archivos de ejemplo con algunas imagenes para comprobar el funcionamiento corrector de los algoritmos
 
-##Valores de la entrada
+## Valores de la entrada
 0: FIFO
 1: RR
 2: SRT
 3: SPN
 4: HRRN
 
-##Output
+## Output
 Se genera el archivo gantt-*.txt. Abrirlo con el HTML que tambien está subido en este repositorio. 
